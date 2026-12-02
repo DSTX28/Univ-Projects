@@ -1,6 +1,7 @@
 # University engineering projects
 
-**Daniel Shaheen** · Electrical Engineering, Micro & Nano Devices and Systems · Texas State University · [Portfolio](https://dstx28.github.io/)
+**Daniel Shaheen** · Electrical Engineering, Micro & Nano Devices and Systems · Texas State University
+(previously Oklahoma State University) · [Portfolio](https://dstx28.github.io/)
 
 Course and workshop projects, one folder each, with report, source files and figures.
 

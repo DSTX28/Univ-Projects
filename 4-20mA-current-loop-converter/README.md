@@ -1,6 +1,6 @@
 # 4–20 mA current-loop to 0–5 V converter
 
-**ECEN 2714/2011 Circuits I Lab · Fall 2025** · designed, simulated, built and bench-tested
+**Oklahoma State University · ECEN 2714/2011 Circuits I Lab · Fall 2025** · designed, simulated, built and bench-tested
 
 4–20 mA current loops are how industrial sensors (pressure, flow, temperature transmitters, including those on
 semiconductor process tools) report readings. Current isn't degraded by long wiring or noise, and 4 mA as
