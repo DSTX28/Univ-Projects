@@ -1,6 +1,6 @@
 # Digital fuel pump: modular SystemVerilog design
 
-**Oklahoma State University · ECEN 2233 Fundamentals of Digital Logic Design**
+**ECEN 2233 Fundamentals of Digital Logic Design**
 
 A small digital system that computes fuel needed and total cost and drives four seven-segment displays,
 written as separate, reusable modules wired together in a top level and verified with a testbench in simulation.
