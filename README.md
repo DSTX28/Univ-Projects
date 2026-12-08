@@ -3,7 +3,7 @@
 **Daniel Shaheen** · Electrical Engineering, Micro & Nano Devices and Systems · Texas State University
 (previously Oklahoma State University) · [Portfolio](https://dstx28.github.io/)
 
-Course and workshop projects, one folder each, with report, source files and figures.
+Course and workshop projects, one folder each, with report, source files and figures. Folders with an arrow icon link to projects that have their own repo.
 
 | Project | What it shows | Tools |
 |---|---|---|
@@ -19,3 +19,4 @@ Course and workshop projects, one folder each, with report, source files and fig
 - [**secom-yield-analysis**](https://github.com/DSTX28/secom-yield-analysis): SPC and yield-excursion analysis
   of real semiconductor production data
 - [**japan-study-abroad**](https://github.com/DSTX28/japan-study-abroad): engineering study abroad (Summer 2026) with technical tours of KEK, JAXA and Mazda; final report and cultural map
+- [**datathon-2025-mission-rescue**](https://github.com/DSTX28/datathon-2025-mission-rescue): 2025 Datathon, team of 4; SQL, R regression and 81 simulated scenarios to save a crippled spacecraft mission, keeping every traveler and $91M of $102M

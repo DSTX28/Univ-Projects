@@ -1,0 +1,9 @@
+[submodule "microprocessors-raspberry-pi"]
+	path = microprocessors-raspberry-pi
+	url = https://github.com/DSTX28/microprocessors-raspberry-pi.git
+[submodule "japan-study-abroad"]
+	path = japan-study-abroad
+	url = https://github.com/DSTX28/japan-study-abroad.git
+[submodule "datathon-2025-mission-rescue"]
+	path = datathon-2025-mission-rescue
+	url = https://github.com/DSTX28/datathon-2025-mission-rescue.git
